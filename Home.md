@@ -1,5 +1,11 @@
 Welcome to the LAB6 wiki!
 
+Questions asked for 2 and 3:
+
+-Did that improve the Silhouette score? If Yes, can you justify why.
+---The score did not improve after scaling the data. Few reason this could happen is that the data is too small and not enough data points to accurately measure the randomness 
+---Using the PCA the score decreased even further. The same reasoning can be applied that the data set is too small to generate a decent score, unless best and worst columns are eliminated. 
+
 a. Description about the ICP
 - For this ICP KMeans clustering and PCA were applied to the dataset.
 
