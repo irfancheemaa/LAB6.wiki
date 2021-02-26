@@ -30,4 +30,6 @@ d. Video link
 
 e. Conclusion 
 i. What you have learned from the ICP
+- For this ICP I learned how to apply the KMeans algorithm and using the elbow method to determine the number of cluster. Also, scaling the data and using PCA.
 ii. What the challenge you have faced
+-Graphing was a bit difficult and fully understand how the KMeans algorithm is utilized.  
