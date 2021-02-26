@@ -27,7 +27,7 @@ c. Design/ implementation(include screenshots with explanations)
 ![](https://github.com/irfancheemaa/LAB6/blob/main/screenshots/6.PNG)
 
 d. Video link 
-
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=8bd7b6b0-3997-4f3a-a117-acdb017d3330
 e. Conclusion 
 i. What you have learned from the ICP
 - For this ICP I learned how to apply the KMeans algorithm and using the elbow method to determine the number of cluster. Also, scaling the data and using PCA.
