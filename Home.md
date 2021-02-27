@@ -32,6 +32,9 @@ c. Design/ implementation(include screenshots with explanations)
 6.The PCA method applied on the scaled data and KMeans algorithm used to determine the silhouette score. 
 ![](https://github.com/irfancheemaa/LAB6/blob/main/screenshots/6.PNG)
 
+7. Added visual and created scatter plot.
+![](https://github.com/irfancheemaa/LAB6/blob/main/screenshots/7.PNG)
+
 d. Video link 
 https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=8bd7b6b0-3997-4f3a-a117-acdb017d3330
 e. Conclusion 
